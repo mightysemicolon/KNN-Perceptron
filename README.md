@@ -26,8 +26,13 @@ Since the full distance matrix is kept in memory, this is meant for small datase
 - Perceptron learning rule on mini-batches: `w = w + lr * X_b^T (y_b - step(X_b w))`. Only misclassified points change the weights.
 - Training stops when all training points are classified correctly, or after `max_iter` epochs.
 
-It is tested on a 2D dataset from `make_classification` (200 points) and the decision boundary is plotted. The two classes in this dataset overlap a little, so the perceptron can not reach 100% and the training accuracy keeps jumping between epochs (roughly between 0.90 and 0.945). This is the expected behavior of the perceptron on data that is not linearly separable.
+It is tested on a 2D dataset from `make_classification` (200 points) and the decision boundary is plotted. The two classes in this dataset overlap a little, so the perceptron can not reach 100% and the training accuracy keeps jumping between epochs. Over the 100 epochs in the notebook it goes from 0.725 to 0.945, most epochs are above 0.90, and the last epoch ends at 0.925. This is the expected behavior of the perceptron on data that is not linearly separable.
 
 ## Requirements
 
 numpy, matplotlib, scikit-learn (only for generating the test data)
+
+## Authorship
+
+All code in this repository was written by me, Mahan Keramati, without
+the help of AI tools.
